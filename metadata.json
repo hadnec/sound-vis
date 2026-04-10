@@ -1,0 +1,5 @@
+{
+  "name": "Audio Player with D3.js Waveform",
+  "description": "A React audio player that visualizes the waveform using D3.js, featuring drag-and-drop upload, seekable cursor, and modern playback controls.",
+  "requestFramePermissions": []
+}
